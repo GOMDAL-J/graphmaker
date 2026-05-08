@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+build/
+*.spec
+dist/GraphMaker.exe
+dist/GraphMaker_v2.exe
+dist/GraphMaker_v3.exe
+

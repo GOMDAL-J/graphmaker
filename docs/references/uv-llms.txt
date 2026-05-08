@@ -1,0 +1,2 @@
+Optional future improvement: use uv for faster Python environment setup. Current build uses pip for simplicity.
+

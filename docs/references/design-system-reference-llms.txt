@@ -1,0 +1,2 @@
+Use a restrained desktop-utility visual style. Prioritize scannability, obvious controls, and readable chart text.
+
